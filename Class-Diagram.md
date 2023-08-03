@@ -1,1 +1,1 @@
-![classDiagram](https://github.com/2003gichohiwaweru/softwaredevlab/assets/124344881/5719e457-7f2c-4ad1-84e6-faaef31980f8)
+![ClassDiagram1](https://github.com/2003gichohiwaweru/softwaredevlab/assets/124344881/6494d72c-1af2-4d1f-b4b4-ff79175d66e0)
