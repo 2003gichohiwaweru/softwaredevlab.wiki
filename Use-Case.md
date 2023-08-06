@@ -1,1 +1,2 @@
-![Use case](https://github.com/2003gichohiwaweru/softwaredevlab/assets/124344881/e8082ee7-1ae7-4e60-a01f-9f615e3b3900)
+
+![UseCase1](https://github.com/2003gichohiwaweru/softwaredevlab/assets/124344881/5ad1932b-c1c6-4170-bca8-d8808406c441)
